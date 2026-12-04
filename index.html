@@ -1,290 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Laiba 3D Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laiba Naeem | Unity Game Developer</title>
+<meta name="description" content="Laiba Naeem is a Unity and C# game developer in Abbottabad, Pakistan. Play her mobile and 3D games, and see her gameplay systems, NavMesh AI and 3D art.">
+<meta name="theme-color" content="#080b12">
+<link rel="canonical" href="https://laibaa09.github.io/MyPortfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Laiba Naeem | Unity Game Developer">
+<meta property="og:description" content="Mobile and 3D games built in Unity and C#. Play the latest builds.">
+<meta property="og:url" content="https://laibaa09.github.io/MyPortfolio/">
+<meta property="og:image" content="https://laibaa09.github.io/MyPortfolio/assets/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Laiba Naeem","jobTitle":"Unity Game Developer","url":"https://laibaa09.github.io/MyPortfolio/","email":"laibaanaeem002@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Abbottabad","addressCountry":"PK"},"alumniOf":"COMSATS University Islamabad","sameAs":["https://github.com/laibanaeem","https://www.linkedin.com/in/laiba-naeem-350b92264/"]}</script>
 </head>
-
 <body>
-  <header>
-    <div class="navbar">
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#hero">Laiba Naeem</a>
+  <nav aria-label="Main">
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <ul id="links">
+      <li><a href="#games">Games</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#models">3D art</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section id="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <p class="role">Unity game developer</p>
+    <h1><span>Hi, I'm</span> <span class="grad">Laiba</span> <span>I Build</span> <span>Worlds</span></h1>
+    <p class="sub">Crafting <strong>immersive 3D experiences</strong>, interactive games in Unity, and intuitive interfaces that live at the edge of art and technology.</p>
+    <div class="btns">
+      <a class="btn" href="#games">Play my games</a>
+      <a class="btn ghost" href="assets/docs/Laiba_Naeem_CV.pdf" download="Laiba_Naeem_CV.pdf">Download CV</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+    </div>
+    <ul class="facts">
+      <li>Abbottabad, Pakistan</li>
+      <li>BSE, COMSATS University (2025)</li>
+      <li>Open to full-time and remote roles</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about">
+    <img src="assets/images/picture.jpg" alt="Portrait of Laiba Naeem" width="400" height="400" loading="lazy">
+    <div>
+      <h2>About</h2>
+      <p>I'm a Software Engineering graduate from COMSATS University Islamabad (Abbottabad campus), working as a game developer intern at Codematics.</p>
+      <p>I like games where the systems and the look support each other. I write the C#, model the environments in Blender and design the interface, so I can take a feature from idea to a playable build.</p>
+      <p>Outside work I play games, and I paint and sketch.</p>
+    </div>
+  </div>
+</section>
+
+<section id="games">
+  <div class="wrap">
+    <h2>Games</h2>
+    <p class="lead">Playable builds and gameplay footage. Every game here is built in Unity with C#.</p>
+
+    <article class="card feature">
+      <div class="thumb"><img src="assets/images/green-garden-title.png" alt="Green Garden: Flower and Animal Rescue title screen with a gardener, sheep, chicken and rabbit" width="800" height="500" loading="lazy"></div>
+      <div class="body">
+        <span class="badge">Newest game</span>
+        <h3>Green Garden: Flower &amp; Animal Rescue</h3>
+        <p>A top-down garden game. Catch animals with a golden net and run a flower nursery: water the pots, collect the flowers and sell them to customers before the timer ends.</p>
+        <p class="role-line"><strong>My role:</strong> Solo developer. Gameplay, NavMesh movement, touch controls, level generator, economy and upgrades, and a first-time player tutorial built with visual cues.</p>
+        <ul class="tags"><li>Unity 6 / URP</li><li>NavMesh</li><li>Touch controls</li><li>Upgrades</li><li>Saved progress</li></ul>
+        <div class="actions">
+          <a class="btn" href="games/testbuild4.apk" download>Download Android APK</a>
+          <button class="btn ghost" data-view="img:assets/images/green-garden-title.png,assets/images/green-garden-howto.png,assets/images/green-garden-continue.png,assets/images/green-garden-paused.png,assets/images/green-garden-settings.png" data-title="Green Garden screenshots">View screenshots</button>
+        </div>
+        <p class="note">Android testing build. In active development.</p>
       </div>
-      <div class="navbarcontent">
-      <img src="assets/images/logo.png" alt="Logo" class="logo" />
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#intro">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </div>
+    </article>
+
+    <div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="assets/images/jelly-garden-gameplay.png" alt="Jelly Garden with colorful jelly fruit and touch controls" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <h3>Jelly Garden</h3>
+          <p>Stretch, squish and slice colorful jelly fruit. Adjustable intensity and elastic movement make a simple touch feel calm.</p>
+          <p class="role-line"><strong>My role:</strong> Solo developer.</p>
+          <ul class="tags"><li>Soft-body deformation</li><li>Touch controls</li><li>3D slicing</li></ul>
+          <div class="actions"><a class="btn" href="games/JellyGarden-v1.2.apk" download>Android APK</a><a class="btn ghost" href="games/jelly-garden.html" target="_blank" rel="noopener">Play in browser</a></div>
+          <p class="note">Browser preview shows an earlier version.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="assets/images/tuktuk-rush-gameplay.png" alt="Tuk-Tuk Rush traffic puzzle with a grid of colorful vehicles" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <h3>Tuk-Tuk Rush</h3>
+          <p>Clear crowded streets in the right order across 30 puzzle levels, earning stars and unlocking color palettes.</p>
+          <p class="role-line"><strong>My role:</strong> Solo developer.</p>
+          <ul class="tags"><li>30 levels</li><li>Tap and swipe</li><li>Saved progress</li></ul>
+          <div class="actions"><a class="btn" href="games/tuktuk-rush.html" target="_blank" rel="noopener">Play in browser</a></div>
+          <p class="note">In development. The browser demo is separate from the Unity project.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="assets/images/sample1.png" alt="Locked in Time escape room game" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <h3>Locked in Time</h3>
+          <p>My final year project: an escape room game with multiple difficulty levels. Every level has its own puzzle, including a jigsaw, a letter sequence, a hidden key and hidden objects.</p>
+          <ul class="tags"><li>Puzzle design</li><li>Difficulty levels</li><li>Game UI</li></ul>
+          <div class="actions"><button class="btn ghost" data-view="video:assets/images/locked-in-time.mp4" data-title="Locked in Time gameplay">Watch gameplay</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="assets/images/lab1.jpeg" alt="3D virtual laboratory with interactive experiments" width="800" height="500" loading="lazy"></div>
+        <div class="body">
+          <h3>3D Lab Experiments</h3>
+          <p>A virtual laboratory where experiments run inside an interactive 3D environment. Built during my Robotics World internship.</p>
+          <ul class="tags"><li>3D virtual labs</li><li>WebGL</li><li>Firebase</li></ul>
+          <div class="actions"><button class="btn ghost" data-view="video:assets/images/lab.mp4" data-title="3D Lab gameplay">Watch gameplay</button><button class="btn ghost" data-view="video:assets/images/3d-lab-ui.mp4" data-title="3D Lab UI overview">UI overview</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Four internships and roles in game development, design and project delivery.</p>
+    <ul class="timeline">
+      <li><h3>Game Developer and Designer (Internship), Codematics Inc</h3><time>2026 to present, Abbottabad IT Park</time><p>Building and designing games in Unity as part of a 6-month internship, collaborating on gameplay features, design and polish.</p></li>
+      <li><h3>Game Developer (Internship), Robotics World</h3><time>Dec 2025 to Jun 2026</time><p>Built 2D/3D games and 3D virtual labs, shipped WebGL builds live on the company website, worked on a Firebase backend, and cut build size and lag through asset and memory optimization.</p></li>
+      <li><h3>UI/UX Designer (Internship), Oxbridge Innovation Solutions</h3><time>Sep 2025 to Nov 2025</time><p>Redesigned an educational app and improved navigation in Moodle LMS.</p></li>
+      <li><h3>Project Manager, Hifah Tech</h3><time>May 2025 to Sep 2025</time><p>Handled client communication and coordinated a team of 8 to 9 people.</p></li>
+      <li><h3>Game UI Team Lead, Elite Tech</h3><time>May 2025 to Aug 2025, remote</time><p>Led and trained a team of 10 to 15 people on game UI.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">What I use to build and ship games.</p>
+    <div class="skills">
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12a4 4 0 0 1 3.9 4.9l-.9 4a2.5 2.5 0 0 1-4.3.9L15 16H9l-1.7 1.8a2.5 2.5 0 0 1-4.3-.9l-.9-4A4 4 0 0 1 6 8z"/><path d="M8 10.5v3M6.5 12h3"/><circle cx="15.5" cy="11" r=".6" fill="currentColor"/><circle cx="17.5" cy="13" r=".6" fill="currentColor"/></svg></span><h3>Game development</h3><p>Unity 6, URP, C#, gameplay systems, physics interactions, NavMesh AI, soft-body deformation, touch controls, 3D slicing.</p></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/><path d="M10 8l-2 2 2 2M14 8l2 2-2 2"/></svg></span><h3>Mobile and builds</h3><p>Android APK pipeline, WebGL builds, Firebase, build-size and performance optimization, debugging.</p></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3z"/><path d="M3.5 7.3L12 12l8.5-4.7M12 12v9.5"/></svg></span><h3>3D and art</h3><p>Blender modeling, texturing, rigging, lighting, polygon-count optimization, VR/AR.</p></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/><path d="M13 13.5h5M13 16.5h3"/></svg></span><h3>UI and tools</h3><p>Unity UI (Canvas), Figma, Adobe XD, Git and GitHub, Visual Studio.</p></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8zM5 16l.6 1.4L7 18l-1.4.6L5 20l-.6-1.4L3 18l1.4-.6z"/></svg></span><h3>AI-assisted workflow</h3><p>Claude, Claude Code, Codex, ChatGPT and GitHub Copilot. Certified: Claude 101 and Claude Code in Action (Anthropic Academy).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="models" class="alt">
+  <div class="wrap">
+    <h2>3D art</h2>
+    <p class="lead">Models I made in Blender. Drag to rotate, scroll or pinch to zoom.</p>
+    <div class="models">
+      <article class="card"><model-viewer src="assets/images/Sveston_Maxfit_Portfolio.glb" alt="Sveston Maxfit watch product visualization" camera-controls auto-rotate shadow-intensity="1" loading="lazy" touch-action="pan-y"></model-viewer><div class="body"><h3>Sveston Maxfit</h3><p>A watch product visualization made for an advertisement.</p></div></article>
+      <article class="card"><model-viewer src="assets/images/helicopter.glb" alt="Stylized helicopter on a circular landing platform" camera-controls auto-rotate shadow-intensity="1" loading="lazy" touch-action="pan-y"></model-viewer><div class="body"><h3>Helicopter</h3><p>A stylized helicopter with rotor construction, on a landing platform.</p></div></article>
+      <article class="card"><model-viewer src="assets/images/train-station.glb" alt="Compact train station environment" camera-controls auto-rotate shadow-intensity="1" loading="lazy" touch-action="pan-y"></model-viewer><div class="body"><h3>Train station</h3><p>A station environment study of architectural forms and spatial layout.</p></div></article>
+      <article class="card"><model-viewer src="assets/images/wardrobe.glb" alt="Wardrobe furniture model" camera-controls auto-rotate shadow-intensity="1" loading="lazy" touch-action="pan-y"></model-viewer><div class="body"><h3>Wardrobe</h3><p>A furniture model focused on proportions and clean surfaces.</p></div></article>
+      <article class="card"><model-viewer src="assets/images/environment.glb" alt="Shooting Arena game environment" camera-controls auto-rotate shadow-intensity="1" loading="lazy" touch-action="pan-y"></model-viewer><div class="body"><h3>Game arena</h3><p>The arena environment used in Shooting Arena, built in Blender.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="design">
+  <div class="wrap">
+    <h2>UI/UX design</h2>
+    <p class="lead">Interface work for apps and games.</p>
+    <div class="mini">
+      <article class="card"><div class="thumb"><img src="assets/images/aj-kya-pakai-ui.png" alt="Ajj Kya Pakai mobile app screens" width="640" height="360" loading="lazy"></div><div class="body"><h3>Ajj Kya Pakai?</h3><p>A mobile app that suggests what to cook from ingredients you already have.</p><div class="actions"><a class="btn ghost" href="https://www.figma.com/design/XzmPwHBydilcn4L87dw4Cs/Ajj-Kya-Pakai-?node-id=4-81" target="_blank" rel="noopener">Open in Figma</a></div></div></article>
+      <article class="card"><div class="thumb"><img src="assets/images/robinson-crusoe-menu.png" alt="Robinson Crusoe survival game main menu" width="640" height="360" loading="lazy"></div><div class="body"><h3>Robinson Crusoe</h3><p>Survival game UI for exploration, crafting and storytelling.</p></div></article>
+      <article class="card"><div class="thumb"><img src="assets/images/webdevdesign.png" alt="WebDevDesign agency website design" width="640" height="360" loading="lazy"></div><div class="body"><h3>WebDevDesign</h3><p>Agency branding and website design for WordPress solutions.</p><div class="actions"><a class="btn ghost" href="https://www.figma.com/design/v4r6868nQi7TZ7woxd6L0l/WebDevDesign?node-id=0-1" target="_blank" rel="noopener">Open in Figma</a></div></div></article>
+      <article class="card"><div class="thumb"><img src="assets/images/exithymia.png" alt="Exithymia escape house game visual design" width="640" height="360" loading="lazy"></div><div class="body"><h3>Exithymia</h3><p>An escape-house game concept with atmospheric lighting.</p></div></article>
+      <article class="card"><div class="thumb"><img src="assets/images/intellica.png" alt="Intellica learning management app" width="640" height="360" loading="lazy"></div><div class="body"><h3>Intellica</h3><p>A mobile learning management app with dashboards and course tracking.</p><div class="actions"><a class="btn ghost" href="https://www.figma.com/design/QaqpSItTjtWChvnDG1rvoK/Prototype-draft-2" target="_blank" rel="noopener">Open in Figma</a><button class="btn ghost" data-view="video:assets/images/intellica.mp4" data-title="Intellica prototype">Watch prototype</button></div></div></article>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">Open to full-time roles, remote work and freelance projects.</p>
+      <ul>
+        <li><a href="mailto:laibaanaeem002@gmail.com">laibaanaeem002@gmail.com</a></li>
+        <li><a href="tel:+923265676908">+92 326 567 6908</a></li>
+        <li><a href="https://www.linkedin.com/in/laiba-naeem-350b92264/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/laibanaeem" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </div>
-  </header>
-
-  <section id="intro" class="intro">
-    <div class="intro-content">
-      <h1>Hi, I'm Laiba</h1>
-      <p>
-        A passionate <span class="highlight">UI/UX Designer</span> and <span class="highlight">Unity Game Developer</span> crafting seamless digital experiences.
-        I blend creativity with functionality to design intuitive interfaces and bring interactive games to life.
-      </p>
-      <p>
-        From Unity to Figma to frontend development, I build engaging experiences that are not only visually appealing, but also interactive and user-focused.
-      </p>
-      <a href="#portfolio" class="cta-button">View My Work</a>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <div class="about-container">
-      <img src="assets/images/picture.jpg" alt="Laiba's Photo" class="about-img">
-      <div class="about-text">
-        <p>Hi! I’m <strong>Laiba</strong>, a creative 3D artist and designer with a background in Software Engineering. I specialize in:</p>
-        <ul>
-          <li>🔷 3D Game Development using <strong>Unity Engine</strong></li>
-          <li>🔷 UI/UX Design with <strong>Figma</strong></li>
-          <li>🔷 Frontend Development using <strong>React & VS Code</strong></li>
-        </ul>
-        <p>I completed my <strong>Software Engineering</strong> degree from <strong>COMSATS University</strong>.</p>
-        <p>I’m currently based in <strong>Abbottabad</strong>, and I love working on visual storytelling and interactive design experiences.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="services" class="section">
-    <h2>Services</h2>
-    <div class="services">
-      <div class="service">
-        <h3>🎨 Games</h3>
-        <p>I create high-quality 3D games, animation, and product visualization.</p>
-      </div>
-      <div class="service">
-        <h3>🧩 UI/UX Design</h3>
-        <p>I design clean and functional interfaces using Figma, ensuring a great user experience.</p>
-      </div>
-      <div class="service">
-        <h3>💻 Frontend Development</h3>
-        <p>I build responsive, user-friendly websites using HTML, CSS, JavaScript, and modern frameworks like React.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio" class="section">
-    <h1 class="h1">My Work</h1>
-    
-    <h2>Games</h2>
-    <div class="project-row">
-      <div class="project-card">
-        <img src="assets/images/sample1.png" alt="Locked in Time Game" class="card-img">
-        <div class="project-text">
-          <h2>Locked in Time – 3D Game</h2>
-          <p>Locked in Time is an immersive escape-room game where every moment matters.
-Solve puzzles, uncover secrets, and break free before time runs out.</p>
-          <a href="https://www.figma.com/design/XzmPwHBydilcn4L87dw4Cs/Ajj-Kya-Pakai-?node-id=4-81&t=z2GqWguiBakbS6l4-1" target="_blank">Figma Link</a>
-          <br>
-          <button class="modal-btn" data-modal="modal-1">See Visuals</button>
-        </div>
-      </div>
-    </div>
-
-    <br><br>
-    
-    <h2>UI/UX Projects</h2>
-    <div class="project-row">
-      
-      <div class="project-card">
-        <img src="assets/images/Aj kya pakai ui.png" alt="Ajj Kya Pakai App" class="card-img">
-        <div class="project-text">
-          <h2>Ajj Kya Pakai? – Mobile App</h2>
-          <p>Design a mobile app that helps households decide what to cook based on the ingredients they already have at home.</p>
-          <a href="https://www.figma.com/design/XzmPwHBydilcn4L87dw4Cs/Ajj-Kya-Pakai-?node-id=4-81&t=z2GqWguiBakbS6l4-1" target="_blank">Figma Link</a>
-          <br>
-          <button class="modal-btn" data-modal="modal-2">See Visuals</button>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="assets/images/webdevdesign.png" alt="Web Dev Design" class="card-img">
-        <div class="project-text">
-          <h2>Web Dev Design - Website</h2>
-          <p>WebDevDesign is a professional web design and development agency specializing in WordPress and offering full-service solutions.</p>
-          <a href="https://www.figma.com/design/v4r6868nQi7TZ7woxd6L0l/WebDevDesign?node-id=0-1&t=8Wx6dUvYNFitfHn4-1" target="_blank">Figma Link</a>
-          <br>
-          <button class="modal-btn" data-modal="modal-3">See Visuals</button>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="assets\images\ss.png" alt="3D Lab UI" class="card-img">
-        <div class="project-text">
-          <h2>3D Lab UI Design</h2>
-          <p>This UI was designed for a 3D laboratory environment with a focus on clarity, usability, and immersion. The design aims to create an engaging experience.</p>
-        
-          <br>
-          <button class="modal-btn" data-modal="modal-4">See Visuals</button>
-        </div>
-      </div>
-
-            <div class="project-card">
-        <img src="assets\images\Main Menu.png" alt="3D Lab UI" class="card-img">
-        <div class="project-text">
-          <h2>AAA Game Project</h2>
-          <p>3D Survival Game based on Novel Robinson Cruse</p>
-          <a href="https://www.figma.com/design/OOJIT785nqxZUUhTZR3zjx/UI-UX-3-?node-id=50-491&t=NOPt6mTFZYae3ImT-0">Figma Link</a>
-          <br>
- 
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="assets\images\exithymia.png" alt="3D Lab UI" class="card-img">
-        <div class="project-text">
-          <h2>Exithymia</h2>
-          <p>Indie Game: Escape House Game</p>
-          <a href="https://www.figma.com/design/hRMlC0LjmTm09CCGIhmePX/exithymia?node-id=0-1&p=f&t=9VGOWwcpRy8LNfRJ-0">Figma Link</a>
-          <br>
-          
-        </div>
-      </div>
-
-            <div class="project-card">
-        <img src="assets\images\intellica image.png" alt="3D Lab UI" class="card-img">
-        <div class="project-text">
-          <h2>Intellica</h2>
-          <p>LMS Mobile Application</p>
-          <a href="https://www.figma.com/design/QaqpSItTjtWChvnDG1rvoK/Prototype-draft-2?t=qtAzwL4uRG4e3Mwi-0">See Details</a>
-          <br>
-          <button class="modal-btn" data-modal="modal-7">Figma Prototype</button>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <p>Email: laibaanaeem002@gmail.com</p>
-    <p>Phone: +923265676908</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/laiba-naeem-350b92264/" target="_blank">linkedin.com/LaibaNaeem</a></p>
-  </section>
-
-  <footer>
-    <p>© 2026 Laiba 3D. All rights reserved.</p>
-  </footer>
-
-  <div id="modal-1" class="modal">
-    <div class="modal-content">
-      <span class="close-btn">&times;</span>
-      <h2>Locked in Time Visuals</h2>
-      <div class="modal-gallery">
-        <img src="assets/images/userprofile.png" alt="Game Visual 1">
-        <img src="assets/images/level1.png" alt="Game Visual 2">
-        <img src="assets/images/level2.png" alt="Game Visual 3">
-        <video controls>
-            <source src="assets/images/locked in time.mp4" type="video/mp4">
-            Your browser does not support video.
-        </video>
-      </div>
-    </div>
+    <form id="form">
+      <label for="n">Name<input id="n" name="name" autocomplete="name" required></label>
+      <label for="e">Email<input id="e" name="email" type="email" autocomplete="email" required></label>
+      <label for="m">Message<textarea id="m" name="message" required></textarea></label>
+      <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" id="send">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
   </div>
+</section>
+</main>
 
-  <div id="modal-2" class="modal">
-    <div class="modal-content">
-      <span class="close-btn">&times;</span>
-      <h2>Ajj Kya Pakai Visuals</h2>
-      <div class="modal-gallery">
-         <img src="assets/images/Aj kya pakai ui.png" alt="App UI">
-         <p>Additional screenshots can go here...</p>
-      </div>
-    </div>
-  </div>
+<footer><span>Laiba Naeem, Unity game developer</span><span>&copy; 2026 Laiba Naeem. All rights reserved.</span></footer>
 
-  <div id="modal-3" class="modal">
-    <div class="modal-content">
-      <span class="close-btn">&times;</span>
-      <h2>Web Dev Design Visuals</h2>
-      <div class="modal-gallery">
-         <img src="assets/images/webdevdesign.png" alt="Web Design">
-      </div>
-    </div>
-  </div>
+<dialog id="viewer" aria-labelledby="vtitle">
+  <div class="dhead"><h2 id="vtitle" style="font-size:1.3rem;margin:0"></h2><button class="close" id="vclose" aria-label="Close">&times;</button></div>
+  <div id="vbody"></div>
+</dialog>
 
-  <div id="modal-4" class="modal">
-    <div class="modal-content">
-      <span class="close-btn">&times;</span>
-      <h2>3D Lab Visuals</h2>
-      <div class="modal-gallery">
-        <video controls>
-            <source src="assets\images\Screen Recording 2026-01-06 151039.mp4" type="video/mp4">
-            Your browser does not support video.
-        </video>
-      </div>
-    </div>
-  </div>
+<script type="module" src="assets/vendor/model-viewer.min.js"></script>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
 
-   <div id="modal-7" class="modal">
-    <div class="modal-content">
-      <span class="close-btn">&times;</span>
-      <h2>Intellica</h2>
-      <div class="modal-gallery">
-        <video controls>
-            <source src="assets\images\intellica.mp4" type="video/mp4">
-            Your browser does not support video.
-        </video>
-      </div>
-    </div>
-  </div>
+const v=document.getElementById('viewer'),vb=document.getElementById('vbody'),vt=document.getElementById('vtitle');
+let opener=null;
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+  const [type,list]=b.dataset.view.split(/:(.*)/s);
+  vt.textContent=b.dataset.title;vb.innerHTML='';opener=b;
+  list.split(',').forEach(src=>{
+    const el=document.createElement(type==='video'?'video':'img');
+    el.src=src;
+    if(type==='video'){el.controls=true;el.preload='metadata'}else{el.alt=b.dataset.title;el.loading='lazy'}
+    vb.appendChild(el);
+  });
+  v.showModal();
+}));
+document.getElementById('vclose').addEventListener('click',()=>v.close());
+v.addEventListener('click',e=>{if(e.target===v)v.close()});
+v.addEventListener('close',()=>{vb.innerHTML='';if(opener)opener.focus()});
 
+document.getElementById('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=e.target,btn=document.getElementById('send'),s=document.getElementById('status');
+  btn.disabled=true;btn.textContent='Sending...';
+  try{
+    const r=await fetch('https://formspree.io/f/xljbbgjo',{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(!r.ok)throw 0;
+    s.textContent='Message sent. I will reply soon.';f.reset();
+  }catch{
+    s.textContent='Could not send. Email me at laibaanaeem002@gmail.com.';
+  }
+  btn.disabled=false;btn.textContent='Send message';
+});
 
-  <script>
-    // --- Hamburger Menu Script ---
-    const hamburger = document.getElementById("hamburger");
-    const navLinks = document.getElementById("nav-links");
-
-    hamburger.addEventListener("click", () => {
-      navLinks.classList.toggle("show");
-    });
-
-    document.querySelectorAll(".nav-links a").forEach(link => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("show");
-      });
-    });
-
-    // --- Modal Popup Script ---
-    const modalBtns = document.querySelectorAll('.modal-btn');
-    const modals = document.querySelectorAll('.modal');
-    const closeBtns = document.querySelectorAll('.close-btn');
-
-    // Open Modal
-    modalBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const modalId = btn.getAttribute('data-modal');
-        document.getElementById(modalId).style.display = "flex";
-      });
-    });
-
-    // Close Modal (X button)
-    closeBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        btn.closest('.modal').style.display = "none";
-      });
-    });
-
-    // Close Modal (Click outside)
-    window.addEventListener('click', (e) => {
-      if (e.target.classList.contains('modal')) {
-        e.target.style.display = "none";
+/* hero particle network */
+(()=>{
+  const c=document.getElementById('net'),x=c.getContext('2d'),hero=c.parentElement;
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let w,hgt,pts=[],raf;
+  function size(){
+    const d=Math.min(devicePixelRatio||1,2);
+    w=hero.clientWidth;hgt=hero.clientHeight;
+    c.width=w*d;c.height=hgt*d;x.setTransform(d,0,0,d,0,0);
+    const n=Math.round(Math.min(90,w*hgt/14000));
+    pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*hgt,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}));
+  }
+  function draw(){
+    x.clearRect(0,0,w,hgt);
+    for(const p of pts){
+      if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>hgt)p.vy*=-1}
+    }
+    for(let i=0;i<pts.length;i++){
+      for(let j=i+1;j<pts.length;j++){
+        const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.hypot(dx,dy);
+        if(d<130){x.strokeStyle='rgba(124,92,252,'+(.18*(1-d/130))+')';x.lineWidth=1;x.beginPath();x.moveTo(pts[i].x,pts[i].y);x.lineTo(pts[j].x,pts[j].y);x.stroke()}
       }
-    });
-  </script>
+      x.fillStyle='rgba(124,92,252,.7)';x.beginPath();x.arc(pts[i].x,pts[i].y,1.6,0,6.283);x.fill();
+    }
+    if(!still)raf=requestAnimationFrame(draw);
+  }
+  size();draw();
+  addEventListener('resize',()=>{cancelAnimationFrame(raf);size();draw()});
+  document.addEventListener('visibilitychange',()=>{if(still)return;document.hidden?cancelAnimationFrame(raf):draw()});
+})();
+</script>
 </body>
 </html>
